@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Duncan Ondieki Nyangau | MP Aspirant - Kitutu Chache South</title>
+  <!-- Google Fonts + simple smooth reset -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #fefcf5;
+      color: #1e2a2f;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* header / nav */
+    .navbar {
+      background: #ffffffdd;
+      backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid #e9e4d8;
+      padding: 1rem 0;
+    }
+
+    .nav-flex {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .logo h1 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      background: linear-gradient(135deg, #1c6e3c, #0b3b2a);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .logo p {
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: #6c5a3e;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #2c4b35;
+      transition: 0.2s;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a:hover {
+      color: #c27e2f;
+      border-bottom: 2px solid #c27e2f;
+    }
+
+    .btn-donate-nav {
+      background: #1f5e3a;
+      color: white !important;
+      padding: 0.5rem 1.2rem;
+      border-radius: 40px;
+      border-bottom: none !important;
+    }
+
+    .btn-donate-nav:hover {
+      background: #0e3f26;
+      color: white !important;
+    }
+
+    /* hero section */
+    .hero {
+      padding: 3rem 0 2rem 0;
+    }
+
+    .hero-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .hero-content {
+      flex: 1.2;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: #e9e0cf;
+      padding: 0.3rem 1rem;
+      border-radius: 40px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #5e3a1f;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero-content h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      line-height: 1.2;
+      color: #1e3a2f;
+      margin-bottom: 1rem;
+    }
+
+    .hero-highlight {
+      color: #c27e2f;
+    }
+
+    .hero-quote {
+      font-size: 1.25rem;
+      border-left: 4px solid #c27e2f;
+      padding-left: 1.2rem;
+      margin: 1.5rem 0;
+      font-weight: 500;
+      color: #2f4d3c;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 1.8rem;
+      margin-top: 1.8rem;
+      flex-wrap: wrap;
+    }
+
+    .hero-stats span {
+      font-weight: 700;
+      color: #1c6e3c;
+    }
+
+    .hero-image {
+      flex: 0.9;
+      background: #e1d5c0;
+      border-radius: 40px;
+      padding: 1rem;
+      text-align: center;
+      box-shadow: 0 20px 35px -12px rgba(0,0,0,0.1);
+    }
+
+    .hero-image .placeholder-portrait {
+      background: #cebc9f;
+      border-radius: 32px;
+      padding: 2rem 1rem;
+      font-weight: bold;
+      font-size: 1.8rem;
+      color: #30200e;
+    }
+
+    /* sections */
+    section {
+      padding: 4rem 0;
+      border-bottom: 1px solid #ece3d8;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 2rem;
+      letter-spacing: -0.3px;
+      position: relative;
+      display: inline-block;
+    }
+    .section-title:after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 0;
+      width: 60px;
+      height: 4px;
+      background: #c27e2f;
+      border-radius: 4px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      margin-top: 1.5rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: 28px;
+      padding: 1.8rem;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.03);
+      transition: 0.25s ease;
+      border: 1px solid #ede6db;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: #dfcfb5;
+      box-shadow: 0 20px 30px -12px rgba(0,0,0,0.08);
+    }
+    .card h3 {
+      font-size: 1.5rem;
+      margin-bottom: 1rem;
+      color: #1f5e3a;
+    }
+    .card p {
+      color: #3f4e46;
+    }
+
+    .promise-card {
+      background: #f2efe7;
+      border-radius: 28px;
+      padding: 2rem;
+      text-align: center;
+      border-left: 6px solid #c27e2f;
+    }
+
+    .swahili-box {
+      background: #eef2e8;
+      border-radius: 32px;
+      padding: 2rem;
+      margin-top: 1rem;
+    }
+
+    .donation-card {
+      background: linear-gradient(125deg, #1b412e, #123826);
+      color: white;
+      border-radius: 40px;
+      padding: 2.5rem;
+      text-align: center;
+    }
+
+    .paybill-details {
+      background: rgba(255,255,240,0.15);
+      border-radius: 28px;
+      padding: 1.5rem;
+      margin: 1.5rem 0;
+      backdrop-filter: blur(2px);
+    }
+
+    .btn {
+      display: inline-block;
+      background: #f4b942;
+      color: #1e2a1c;
+      font-weight: 700;
+      padding: 0.8rem 2rem;
+      border-radius: 60px;
+      text-decoration: none;
+      transition: 0.2s;
+      border: none;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+
+    .btn-outline-light {
+      background: transparent;
+      border: 2px solid #f4b942;
+      color: #f4b942;
+    }
+    .btn-outline-light:hover {
+      background: #f4b942;
+      color: #1e2a1c;
+    }
+
+    footer {
+      background: #171f1b;
+      color: #cccbc4;
+      padding: 2.5rem 0;
+      text-align: center;
+    }
+
+    @media (max-width: 768px) {
+      .hero-content h1 {
+        font-size: 2.2rem;
+      }
+      .nav-flex {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .container {
+        padding: 0 1.2rem;
+      }
+      section {
+        padding: 2.5rem 0;
+      }
+    }
+
+    .tagline {
+      font-size: 0.95rem;
+      margin-top: 0.5rem;
+      color: #5e6a62;
+    }
+    .impact-number {
+      font-weight: 800;
+      font-size: 1.4rem;
+      color: #c27e2f;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container nav-flex">
+    <div class="logo">
+      <h1>Duncan Ondieki Nyangau</h1>
+      <p>MP Aspirant — Kitutu Chache South</p>
+    </div>
+    <div class="nav-links">
+      <a href="#who">Who He Is</a>
+      <a href="#vision">Vision</a>
+      <a href="#promise">Promise</a>
+      <a href="#swahili">Kiswahili</a>
+      <a href="#support" class="btn-donate-nav">Support Campaign</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <div class="container hero">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">📢 Kitutu Chache South deserves action</div>
+        <h1>Your Story.<br> <span class="hero-highlight">His Mission.</span> Our Future.</h1>
+        <p class="hero-quote">“I was trained to tell true stories. Now I'm ready to serve yours.”<br>— Duncan Ondieki Nyangau</p>
+        <div class="hero-stats">
+          <div>🎓 <span>Multimedia University '20</span><br>Film & Animation</div>
+          <div>🏛️ <span>St. Mary's Yala</span><br>Nyakoe Highway Primary</div>
+        </div>
+        <a href="#support" class="btn" style="margin-top: 1.5rem; display: inline-block;">🚀 Fuel the movement</a>
+      </div>
+      <div class="hero-image">
+        <div class="placeholder-portrait">
+          📸 DUNCAN ONDIEKI<br>
+          <span style="font-size: 0.9rem;">Leader. Listener. Son of this soil.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- who he is section -->
+  <section id="who">
+    <div class="container">
+      <h2 class="section-title">Who He Is</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>🌱 Rooted at home</h3>
+          <p>A son of this constituency. Educated at <strong>Nyakoe Highway Primary</strong>, shaped at <strong>St. Mary's School Yala</strong>. Trained in Film Production & Animation at <strong>Multimedia University of Kenya (Graduate 2020)</strong>. Duncan knows how to listen, frame issues, and deliver results.</p>
+        </div>
+        <div class="card">
+          <h3>🎯 Why He's Running</h3>
+          <p>Because representation isn't a title — it's your voice at the decision table. Because oversight means every shilling allocated must serve you. He runs to rewrite the story of Kitutu Chache South with dignity and progress.</p>
+        </div>
+        <div class="card">
+          <h3>⚡ A trained storyteller</h3>
+          <p>Film production taught him structure, patience, and impact. Duncan applies that same rigour to legislation, resource allocation, and community engagement. Stories drive change — and so will your voice.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- what he will do + oversight -->
+  <section id="vision">
+    <div class="container">
+      <h2 class="section-title">What He Will Do</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>📜 Legislate for prosperity</h3>
+          <p>Create jobs, fix healthcare, and uplift education. Duncan will champion laws that prioritise local enterprise, youth internships, and quality universal healthcare for every family.</p>
+        </div>
+        <div class="card">
+          <h3>👥 Represent every voice</h3>
+          <p>Every farmer, boda rider, youth, mother, and elder. Duncan believes in open-door leadership — weekly ward meetings and accessible constituency offices.</p>
+        </div>
+        <div class="card">
+          <h3>📊 Oversee with transparency</h3>
+          <p>Monthly feedback reports on county & national funds. You’ll know where every shilling goes. No opacity, no shortcuts — just accountability.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promise section with slogan -->
+  <section id="promise" style="background: #faf8f2;">
+    <div class="container">
+      <div class="promise-card">
+        <h2 style="font-size: 1.8rem; margin-bottom: 0.5rem;">🤝 His Promise</h2>
+        <p style="font-size: 1.3rem; font-style: italic; margin: 1rem 0;">“I was trained to tell true stories. Now I'm ready to serve yours.”</p>
+        <p style="font-weight: 600;">— Duncan Ondieki Nyangau</p>
+        <div style="margin-top: 1.5rem; font-size: 1.2rem; font-weight: 800; background: #dcd0bb; display: inline-block; padding: 0.5rem 1.8rem; border-radius: 60px;">⚡ Duncan for MP — Your Story. His Mission. Our Future.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kiswahili section -->
+  <section id="swahili">
+    <div class="container">
+      <h2 class="section-title">Kiswahili / Tujenge Pamoja</h2>
+      <div class="swahili-box">
+        <h3 style="font-size: 1.8rem; color: #2b5a3b;">Duncan Ondieki Nyangau — Mgombea wa Ubunge</h3>
+        <div style="display: flex; flex-wrap: wrap; gap: 2rem; margin-top: 1.5rem;">
+          <div style="flex:1">
+            <p><strong>👤 Yeye ni nani</strong><br>Mwana wa eneo hili. Alisoma Nyakoe Highway Primary, akaunda tabia yake St. Mary's School Yala, na kuhitimu katika Film Production & Animation kutoka Multimedia University of Kenya (2020). Duncan anajua kusikiliza, kuweka wazi masuala, na kuleta matokeo.</p>
+            <p style="margin-top: 1rem;"><strong>🏿 Kwanesa anawania</strong><br>Kwa sababu uwakilishi si cheo — ni sauti yako mezani. Kwa sababu kila shilingi inayotengwa ni yako, na ni lazima ifanye kazi kwako.</p>
+          </div>
+          <div style="flex:1">
+            <p><strong>⚡ Atakachofanya</strong><br>✓ Kutunga sheria za ajira, afya bora, na elimu thabiti<br>✓ Kuwawakilisha kila mkulima, boda boda, kijana, mama, na mzee<br>✓ Kusimamia rasilimali za serikali kwa uwazi na taarifa kila mwezi</p>
+            <p style="margin-top: 1rem;"><strong>💚 Ahadi Yake</strong><br>“Nilifundishwa kusimulia hadithi za kweli. Sasa niko tayari kuhudumia yenu.”<br><strong>Kaulimbiu:</strong> Duncan Ubungeni — Hadithi Yenu. Dhamira Yake. Mustakabali Wetu.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Support / Contribution section with dynamic MPESA paybill -->
+  <section id="support">
+    <div class="container">
+      <div class="donation-card">
+        <h2 style="font-size: 2.2rem; margin-bottom: 0.5rem;">⭐ Your support turns vision into votes</h2>
+        <p style="font-size: 1.1rem; opacity: 0.9; max-width: 600px; margin: 0 auto 1.2rem auto;">Every contribution — big or small — fuels a cleaner, stronger campaign. Let's build our constituency — one voice, one shilling, one victory at a time.</p>
+        
+        <div class="paybill-details">
+          <p style="font-weight: 800; font-size: 1.6rem; margin-bottom: 0.5rem;">📱 Paybill: <span style="background: #f4b942; color:#1e3a2f; padding: 0.2rem 1rem; border-radius: 60px;">0791700666</span></p>
+          <p style="font-size: 1.1rem;">🏦 <strong>MPESA TILL NUMBER / Paybill:</strong> Use Business No. <strong>0791700666</strong></p>
+          <p>✍️ <strong>Account:</strong> Your Name (e.g., JAMES OTIENO) </p>
+          <p style="margin-top: 0.5rem;">💡 *Or scan/click to send — every shilling brings us closer to transformative leadership.*</p>
+        </div>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 1.2rem; justify-content: center;">
+          <button id="copyPaybillBtn" class="btn" style="background: #f4b942; color: #1f3b2c;">📋 Copy Paybill Number</button>
+          <a href="https://www.mpesa.com/send-money" target="_blank" class="btn btn-outline-light">🔗 Open M-PESA (Sim Toolkit Ready)</a>
+        </div>
+        <p style="margin-top: 1.5rem; font-size: 0.85rem;">⬆️ Support the movement: Duncan for MP — Your donation will be used for voter engagement & transparent campaign operations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- call to action / grassroots - corrected to 5 wards engagement -->
+  <section style="border-bottom: none; background: #fffaf0;">
+    <div class="container" style="text-align: center;">
+      <h2 style="font-size: 1.8rem;">🗳️ Let's build Kitutu Chache South — together</h2>
+      <div style="display: flex; justify-content: center; gap: 2rem; flex-wrap: wrap; margin: 2rem 0 1rem;">
+        <div><span class="impact-number">✓ 5+</span><br>wards active engagement</div>
+        <div><span class="impact-number">✓ 24/7</span><br>open feedback line</div>
+        <div><span class="impact-number">✓ monthly</span><br>transparency reports</div>
+      </div>
+      <p style="max-width: 650px; margin: 1rem auto;">Duncan Ondieki Nyangau's campaign is people-first. Join WhatsApp groups, attend barazas, or share this page. <strong>Hadithi Yenu. Dhamira Yake.</strong></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p><strong>Duncan Ondieki Nyangau — MP Aspirant, Kitutu Chache South</strong></p>
+    <p style="margin-top: 0.5rem;">📍 P.O BOX Kitutu Chache | 📞 Campaign hotline: +254 791 700666 (info line)</p>
+    <p style="margin-top: 1rem;">✨ #DuncanForMP #YourStoryHisMission ✨</p>
+    <p style="margin-top: 1rem; font-size: 0.8rem;">© 2025 | Clean leadership rooted in transparency & service</p>
+  </div>
+</footer>
+
+<script>
+  (function() {
+    // Smooth scroll for all anchor links
+    const allLinks = document.querySelectorAll('a[href^="#"]');
+    allLinks.forEach(link => {
+      link.addEventListener('click', function(e) {
+        const targetId = this.getAttribute('href');
+        if (targetId === "#" || targetId === "") return;
+        const targetElement = document.querySelector(targetId);
+        if (targetElement) {
+          e.preventDefault();
+          targetElement.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+          history.pushState(null, null, targetId);
+        }
+      });
+    });
+
+    // Copy Paybill button with modern feedback
+    const copyBtn = document.getElementById('copyPaybillBtn');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', () => {
+        const paybillNumber = '0791700666';
+        navigator.clipboard.writeText(paybillNumber).then(() => {
+          const originalText = copyBtn.innerText;
+          copyBtn.innerText = '✅ Copied!';
+          copyBtn.style.background = '#2e8b57';
+          setTimeout(() => {
+            copyBtn.innerText = originalText;
+            copyBtn.style.background = '#f4b942';
+          }, 1800);
+        }).catch(() => {
+          alert('Could not copy automatically. Paybill: 0791700666');
+        });
+      });
+    }
+
+    // Dynamic console greeting
+    console.log("Duncan for MP — 5+ Wards engagement | Kitutu Chache South | Your Story. His Mission.");
+
+    // If URL has #support, ensure it scrolls nicely after load
+    if (window.location.hash === '#support') {
+      setTimeout(() => {
+        const supportEl = document.getElementById('support');
+        if (supportEl) supportEl.scrollIntoView({ behavior: 'smooth' });
+      }, 100);
+    }
+
+    // Additional micro-interaction: add a hover ripple to buttons, just for clean feel
+    const btns = document.querySelectorAll('.btn');
+    btns.forEach(btn => {
+      btn.addEventListener('mouseenter', (e) => {
+        btn.style.transform = 'scale(1.02)';
+      });
+      btn.addEventListener('mouseleave', () => {
+        btn.style.transform = 'scale(1)';
+      });
+    });
+  })();
+</script>
+</body>
+</html>
